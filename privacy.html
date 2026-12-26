@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Privacy · Racoon Car Wash / Енотомойка</title>
+<title>Privacy · Raccoon Car Wash / Енотомойка</title>
 <link rel="icon" href="icon.png">
 <style>
 *{box-sizing:border-box}
@@ -24,11 +24,11 @@ footer{padding-top:18px;border-top:1px solid #d5e9ec;margin-top:30px}
 </head>
 <body>
 <main>
-<header><img alt="" src="icon.png" width="62" height="62"><b id="brand">Racoon Car Wash</b>
+<header><img alt="" src="icon.png" width="62" height="62"><b id="brand">Raccoon Car Wash</b>
 <nav aria-label="Language"><button type="button" lang="en" onclick="showPage('en')">English</button><button type="button" lang="ru" onclick="showPage('ru')">Русский</button></nav>
 </header>
 <article lang="en"><h1>Privacy policy</h1>
-<p>Racoon Car Wash is an offline game. It does not collect personal information, track players or send gameplay data to the developer or third parties. There are no accounts, ads or third-party analytics services in the game.</p>
+<p>Raccoon Car Wash is an offline game. It does not collect personal information, track players or send gameplay data to the developer or third parties. There are no accounts, ads or third-party analytics services in the game.</p>
 <h2>On your iPhone</h2>
 <p>The game reads the system language to select its initial language. Progress, coins, the collection, the last play time, language and sound settings are saved on your device. They stay there until the app and its data are deleted. The developer has no copy and cannot restore a lost save. System backups are managed through your device settings.</p>
 <h2>Website and support</h2>
@@ -49,7 +49,7 @@ footer{padding-top:18px;border-top:1px solid #d5e9ec;margin-top:30px}
 <script>
 function showPage(code) {
  document.documentElement.lang=code;
- document.getElementById('brand').textContent=code==='ru'?'Енотомойка':'Racoon Car Wash';
+ document.getElementById('brand').textContent=code==='ru'?'Енотомойка':'Raccoon Car Wash';
  document.querySelectorAll('article').forEach(section=>section.hidden=section.lang!==code);
  document.querySelectorAll('button').forEach(btn=>btn.setAttribute('aria-pressed',String(btn.lang===code)));
 }

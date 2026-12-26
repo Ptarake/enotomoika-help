@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Support · Racoon Car Wash / Енотомойка</title>
+<title>Support · Raccoon Car Wash / Енотомойка</title>
 <link rel="icon" href="icon.png">
 <style>
 *{box-sizing:border-box}
@@ -24,7 +24,7 @@ footer{padding-top:18px;border-top:1px solid #d5e9ec;margin-top:30px}
 </head>
 <body>
 <main>
-<header><img alt="" src="icon.png" width="62" height="62"><b id="brand">Racoon Car Wash</b>
+<header><img alt="" src="icon.png" width="62" height="62"><b id="brand">Raccoon Car Wash</b>
 <nav aria-label="Language"><button type="button" lang="en" onclick="showPage('en')">English</button><button type="button" lang="ru" onclick="showPage('ru')">Русский</button></nav>
 </header>
 <article lang="en"><h1>Game support</h1>
@@ -55,7 +55,7 @@ footer{padding-top:18px;border-top:1px solid #d5e9ec;margin-top:30px}
 <script>
 function showPage(code) {
  document.documentElement.lang=code;
- document.getElementById('brand').textContent=code==='ru'?'Енотомойка':'Racoon Car Wash';
+ document.getElementById('brand').textContent=code==='ru'?'Енотомойка':'Raccoon Car Wash';
  document.querySelectorAll('article').forEach(section=>section.hidden=section.lang!==code);
  document.querySelectorAll('button').forEach(btn=>btn.setAttribute('aria-pressed',String(btn.lang===code)));
 }
