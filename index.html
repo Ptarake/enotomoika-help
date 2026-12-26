@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Support · Raccoon Car Wash / Енотомойка</title>
+<link rel="icon" href="icon.png">
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#eff9f9;color:#10304a;font:17px/1.53 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+main{width:min(720px,94%);margin:clamp(16px,5vw,56px) auto}
+header,nav,footer{display:flex;align-items:center;gap:14px;flex-wrap:wrap}
+header{margin:0 6px 24px}header b{font-size:clamp(16px,3vw,22px);letter-spacing:-.03em}header img{border-radius:19px;width:62px;box-shadow:0 4px #b4e4e6}
+nav{margin-left:auto;background:#d6ebed;border-radius:20px;gap:3px;padding:4px}nav button{cursor:pointer;border:none;background:transparent;color:#133a54;font:inherit;font-weight:650;font-size:15px;padding:8px 14px;border-radius:16px}
+nav button[aria-pressed=true]{color:white;background:#10304a}
+article{background:white;border-radius:28px;padding:clamp(20px,5vw,44px);box-shadow:0 6px 0 #c6e4e7}
+h1{font-size:clamp(27px,6vw,42px);line-height:1.1;margin:0 0 24px;letter-spacing:-.035em}
+h2{font-size:21px;line-height:1.27;margin:26px 0 6px}p{margin:6px 0 16px}
+a{color:#006568;font-weight:bold;text-decoration-thickness:1px;text-underline-offset:3px;overflow-wrap:anywhere}
+.contact{background:#e2f8f5;border-radius:17px;padding:16px 21px;margin:20px 0}
+footer{padding-top:18px;border-top:1px solid #d5e9ec;margin-top:30px}
+[hidden]{display:none}
+</style>
+</head>
+<body>
+<main>
+<header><img alt="" src="icon.png" width="62" height="62"><b id="brand">Raccoon Car Wash</b>
+<nav aria-label="Language"><button type="button" lang="en" onclick="showPage('en')">English</button><button type="button" lang="ru" onclick="showPage('ru')">Русский</button></nav>
+</header>
+<article lang="en"><h1>Game support</h1>
+<p>Need a hand with a wash? Email us with your iPhone model, iOS version, what happened and which car or district you were playing.</p>
+<div class="contact"><a href="mailto:yayastudio1109@gmail.com">yayastudio1109@gmail.com</a></div>
+<h2>My progress bar is almost full</h2>
+<p>Lift your finger and look for the drop marker on the car. Aim the jet there to clean the last spot.</p>
+<h2>How do I move?</h2>
+<p>Finish all 17 upgrades at the current wash. Hiring the two helpers is optional. Moving resets coins, equipment and crew. You keep your stats and album.</p>
+<h2>Sound and language</h2>
+<p>Tap the gear at the top right. Tap the speaker or note to mute the corresponding channel. Choose English or Русский below the sliders.</p>
+<h2>Where is my progress?</h2>
+<p>Progress is stored locally. Deleting the app can erase your save. Please contact us before reinstalling if you have a problem.</p>
+<footer><a href="privacy.html?lang=en">Privacy policy</a></footer></article>
+<article lang="ru"><h1>Поддержка</h1>
+<p>Если в игре что-то пошло не так, напишите нам. Укажите модель iPhone, версию iOS и опишите, на какой машине или в каком районе возникла проблема.</p>
+<div class="contact"><a href="mailto:yayastudio1109@gmail.com">yayastudio1109@gmail.com</a></div>
+<h2>До конца мойки осталась пара процентов</h2>
+<p>Уберите палец с экрана. Через несколько секунд капля покажет, где осталось пятно. Направьте туда струю.</p>
+<h2>Как переехать?</h2>
+<p>Купите все 17 улучшений мойки. Нанимать енотов необязательно. При переезде обнулятся монеты, оборудование и команда. Альбом и статистика останутся.</p>
+<h2>Звук и язык</h2>
+<p>Нажмите на шестерёнку в правом верхнем углу. Прикосновение к динамику или ноте отключает соответствующий канал. Под ползунками выберите English или Русский.</p>
+<h2>Где хранится прогресс?</h2>
+<p>Игра сохраняет прогресс на устройстве. После удаления приложения сохранение можно потерять. Если возникла проблема, напишите нам перед переустановкой.</p>
+<footer><a href="privacy.html?lang=ru">Политика конфиденциальности</a></footer></article>
+</main>
+<script>
+function showPage(code) {
+ document.documentElement.lang=code;
+ document.getElementById('brand').textContent=code==='ru'?'Енотомойка':'Raccoon Car Wash';
+ document.querySelectorAll('article').forEach(section=>section.hidden=section.lang!==code);
+ document.querySelectorAll('button').forEach(btn=>btn.setAttribute('aria-pressed',String(btn.lang===code)));
+}
+const locale=new URLSearchParams(location.search).get('lang')||navigator.language||'en';
+showPage(/^ru(-|$)/i.test(locale)?'ru':'en');
+</script>
+</body>
+</html>
